@@ -2,7 +2,7 @@
 
 Your Visual Effects define the de facto state
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-blue.svg)](https://www.microsoft.com/windows)
 [![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C.svg)](https://en.cppreference.com/w/cpp/23)
 
@@ -59,5 +59,5 @@ When protection is enabled, visfacto reads the current value of each protected s
 
 ## License
 
-Copyright (c) UnnamedOrange. Licensed under the MIT License.
+Copyright (c) UnnamedOrange. Licensed under MITNC-1.0.
 See the [LICENSE](./LICENSE) file in the repository root for full license text.
